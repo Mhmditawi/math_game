@@ -1,0 +1,30 @@
+name: math_game
+description: A fun and interactive math game to challenge your skills!
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0  # For API calls and backend communication
+  cupertino_icons: ^1.0.2  # iOS-style icons
+  shared_preferences: ^2.0.15  # To store user data locally
+  provider: ^6.0.5  # For state management
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0  # For linting and good coding practices
+  dart_code_metrics: ^4.19.2  # For static analysis (Note: Discontinued)
+  flutter_launcher_icons: ^0.10.0  # For generating app icons
+
+flutter:
+  uses-material-design: true  # To use Material Design components
+
+  # Removed the assets section as no external resources are needed.
+
+  # Removed the custom fonts section since the default system fonts will be used.

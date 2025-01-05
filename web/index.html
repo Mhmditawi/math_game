@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Base href for serving from non-root paths -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <!-- Meta tags for character encoding, viewport, and browser compatibility -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+
+  <!-- Description for SEO -->
+  <meta name="description" content="A fun and interactive math game to challenge your skills!">
+
+  <!-- iOS-specific meta tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Math Game">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon for browser tabs -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <!-- Title for the browser tab -->
+  <title>Math Game</title>
+
+  <!-- Manifest file for Progressive Web App support -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Flutter service worker for caching -->
+  <script>
+    const serviceWorkerVersion = null; // The value below is injected by flutter build
+  </script>
+
+  <!-- Flutter initialization JS -->
+  <script src="flutter.js" defer></script>
+</head>
+<body>
+  <script>
+    // Initialize and load the Flutter app
+    window.addEventListener('load', function(ev) {
+      _flutter.loader.loadEntrypoint({
+        serviceWorker: {
+          serviceWorkerVersion: serviceWorkerVersion,
+        },
+        onEntrypointLoaded: function(engineInitializer) {
+          engineInitializer.initializeEngine().then(function(appRunner) {
+            appRunner.runApp();
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
